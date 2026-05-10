@@ -1,0 +1,14 @@
+<style>
+    body { background: #fce4ec; display: flex; align-items: center; justify-content: center; height: 100vh; }
+    #box { font-size: 100px; cursor: pointer; transition: 0.5s; }
+    #box:hover { transform: scale(1.2); }
+    #reveal { display: none; font-size: 1.5rem; color: #ad1457; text-align: center; }
+</style>
+<div id="box" onclick="openBox()">🎁</div>
+<div id="reveal"><h1>🌸 Happy Birthday 🌸</h1><p>Meri Gudiya, mera sabse pyara gift aap ho! ❤️</p></div>
+<script>
+    function openBox() {
+        document.getElementById('box').style.display = 'none';
+        document.getElementById('reveal').style.display = 'block';
+    }
+</script>
